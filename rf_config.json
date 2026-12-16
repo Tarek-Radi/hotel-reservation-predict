@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "columns": [
+    "hotel",
+    "meal",
+    "market_segment",
+    "distribution_channel",
+    "reserved_room_type",
+    "deposit_type",
+    "customer_type",
+    "arrival_date_month",
+    "lead_time",
+    "arrival_date_day_of_month",
+    "stays_in_weekend_nights",
+    "stays_in_week_nights",
+    "adults",
+    "children",
+    "babies",
+    "is_repeated_guest",
+    "previous_cancellations",
+    "previous_bookings_not_canceled",
+    "adr",
+    "required_car_parking_spaces",
+    "total_of_special_requests"
+  ],
+  "accuracy": 0.7721042955039278,
+  "roc_auc": 0.8037417818469196,
+  "threshold": 0.5,
+  "test_start": "2017-01-12",
+  "sklearn_version": "1.10.0"
+}
